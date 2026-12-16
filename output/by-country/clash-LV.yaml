@@ -5,28 +5,173 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - xiaohe
-  type: vless
-  server: 45.38.143.210
-  port: 30584
-  uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
-  servername: m.vk.com
-  client-fingerprint: edge
+  servername: ''
+- name: 🇱🇻 LV 02 - xiaohe
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.15
+- name: 🇱🇻 LV 03 - xiaohe
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
+- name: 🇱🇻 LV 04 - xiaohe
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 05 - xiaohe
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
+- name: 🇱🇻 LV 06 - xiaohe
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 07 - xiaohe
+  type: vless
+  server: 104.27.127.133
+  port: 2083
+  uuid: d21d1bf2-206a-41c6-a40c-49bdd1f6f3be
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+  network: ws
+  ws-opts:
+    path: /c216a10ece89acba?ed=2560
+    headers:
+      Host: net-bridge-c9d0c4-gw.prod-relay-3c3937.workers.dev
+- name: 🇱🇻 LV 08 - xiaohe
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 09 - xiaohe
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.15
+- name: 🇱🇻 LV 10 - xiaohe
+  type: vmess
+  server: 87.82.206.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇻 LV 11 - xiaohe
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.206.17
+- name: 🇱🇻 LV 12 - xiaohe
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇱🇻 LV 01 - xiaohe
+  - 🇱🇻 LV 02 - xiaohe
+  - 🇱🇻 LV 03 - xiaohe
+  - 🇱🇻 LV 04 - xiaohe
+  - 🇱🇻 LV 05 - xiaohe
+  - 🇱🇻 LV 06 - xiaohe
+  - 🇱🇻 LV 07 - xiaohe
+  - 🇱🇻 LV 08 - xiaohe
+  - 🇱🇻 LV 09 - xiaohe
+  - 🇱🇻 LV 10 - xiaohe
+  - 🇱🇻 LV 11 - xiaohe
+  - 🇱🇻 LV 12 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇱🇻 LV 01 - xiaohe
+  - 🇱🇻 LV 02 - xiaohe
+  - 🇱🇻 LV 03 - xiaohe
+  - 🇱🇻 LV 04 - xiaohe
+  - 🇱🇻 LV 05 - xiaohe
+  - 🇱🇻 LV 06 - xiaohe
+  - 🇱🇻 LV 07 - xiaohe
+  - 🇱🇻 LV 08 - xiaohe
+  - 🇱🇻 LV 09 - xiaohe
+  - 🇱🇻 LV 10 - xiaohe
+  - 🇱🇻 LV 11 - xiaohe
+  - 🇱🇻 LV 12 - xiaohe
 rules:
 - MATCH,PROXIES
